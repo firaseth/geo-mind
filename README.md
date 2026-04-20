@@ -1,57 +1,76 @@
-# Geo-Mind: The Semantic Urban Explorer
+# 🧭 Geo-Mind: Urban Intent Intelligence
 
-![Geo-Mind](https://picsum.photos/seed/geovibe/1200/400)
+[![Vite](https://img.shields.io/badge/Vite-6.x-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/)
+[![React](https://img.shields.io/badge/React-19.0-61DAFB?logo=react&logoColor=black)](https://react.dev/)
+[![Gemini](https://img.shields.io/badge/Gemini-AI-orange?logo=google-gemini&logoColor=white)](https://ai.google.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind-4.x-38B2AC?logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 
-## 🌐 The Concept: Beyond Keywords
-**Geo-Mind** is an intent-driven discovery engine that transforms how we interact with our cities. Traditional search engines find *places*; Geo-Mind finds *experiences* that match your current mindset. By synthesizing human intent, live environmental data, and precise location grounding, it serves as your proactive urban agent.
+**Geo-Mind** is a professional-grade urban intent engine designed to decode your environment using high-fidelity spatial reasoning and Google's Gemini Intelligence. It provides a unique "Editorial" UI for urban exploration and a specialized "Drive Protocol" for hands-free interaction.
 
-## ✨ Core Pillars
+![Splash Screen](https://via.placeholder.com/1200x600/0c0c0c/d4af37?text=Geo-Mind+Urban+Intelligence)
 
-### 🎙️ Advanced Aural Interface
-Specially designed for the motion-active user. Whether you're walking, running, or driving, the **Hands-Free (Drive Mode)** utilizes high-performance speech recognition and Gemini-powered **Text-to-Speech (Modality.AUDIO)** to provide a voice-in, voice-out experience.
+## ✨ Core Features
 
-### 🧠 Intent Synthesis Engine
-Powered by **Gemini 1.5**, the engine decodes complex, subjective prompts like *"I need a cozy spot for a quiet conversation"* or *"Find me a late-night healthy snack that isn't fast food."* It understands the *why* behind your destination.
+- **🧠 Neural Grounding**: Leverages Gemini Flash for real-time local search and recommendation accuracy.
+- **🛰️ Spatial Awareness**: Automatically factors in your geolocation and current environmental context (weather, time of day).
+- **🌪️ Drive Protocol**: A dedicated high-contrast, voice-first interface optimized for hands-free use.
+- **🎙️ Bimodal Interaction**: Seamlessly switch between tactile (text) and aural (voice) communication modes.
+- **💎 Editorial Aesthetics**: A premium design system built on glassmorphism, Italian-inspired typography, and fluid motion.
 
-### ⛅ Environmental Intelligence
-Integrated with free real-time weather telemetry. Geo-Mind dynamically adjusts its logic based on the sky—prioritizing garden terraces on sunny afternoons and sheltered sanctuaries during rainy evenings.
+## 🛠️ Tech Stack
 
-### 🏛️ Editorial Aesthetic
-A prestige design language that balances high-end editorial typography with tactical modularity. Swapping between "Prestige" and "Tactical" modes allows users to transition from planning to action seamlessly.
-
-## 🛠️ Technical Architecture
-- **Framework**: [React 19](https://reactjs.org/) + [Vite](https://vitejs.dev/)
-- **Intelligence**: [Google Gemini API](https://aistudio.google.com/) (Multimodal & Grounding)
-- **Logic Layers**: TypeScript (Strict Typings)
-- **Styling**: [Tailwind CSS 4.0](https://tailwindcss.com/)
-- **Animation**: [Framer Motion](https://www.framer.com/motion/)
-- **Context Engines**: Web GeoLocation API + Web Speech API + wttr.in
+- **Framework**: React 19 + Vite
+- **AI Core**: Google Gemini SDK (`@google/genai`)
+- **Styling**: Tailwind CSS 4.0
+- **Animations**: Framer Motion (via `motion/react`)
+- **Icons**: Lucide React
+- **Context API**: `wttr.in` (Environmental primitives)
 
 ## 🚀 Getting Started
 
-1. **Clone the repository:**
+### Prerequisites
+
+- Node.js 18+
+- A Google AI Studio API Key ([Get one here](https://aistudio.google.com/))
+
+### Installation
+
+1. Clone the repository:
    ```bash
-   git clone https://github.com/[your-username]/geo-mind.git
+   git clone https://github.com/your-username/geo-mind.git
+   cd geo-mind
    ```
 
-2. **Install dependencies:**
+2. Install dependencies:
    ```bash
    npm install
    ```
 
-3. **Configure Environment:**
-   Create a `.env` file and add your Gemini API Key:
-   ```env
-   GEMINI_API_KEY=your_key_here
+3. Configure environment variables:
+   ```bash
+   cp .env.example .env
+   # Edit .env and add your VITE_GEMINI_API_KEY
    ```
 
-4. **Launch Discovery:**
+4. Launch the engine:
    ```bash
    npm run dev
    ```
 
-## 📜 Intellectual Foundation
-Geo-Mind was built to bridge the gap between "Search" and "Intelligence." It is grounded in the belief that AI should be a proactive bridge between our digital needs and the physical world.
+## 🏗️ Architecture
+
+```text
+src/
+├── components/     # High-fidelity UI primitives
+├── hooks/          # Spatial and aural logic (Speech, Location)
+├── services/       # Core business logic (AI communication)
+├── types/          # Centralized data structures
+└── index.css       # Design system tokens and layout layers
+```
+
+## 📜 License
+
+SPDX-License-Identifier: Apache-2.0
 
 ---
-*Developed by [firaseth] — 2026*
+*Created for the next generation of urban explorers.*

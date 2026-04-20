@@ -2,12 +2,28 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Google AI Studio App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Geo-Mind | Urban Intent Intelligence</title>
+    <meta name="description" content="Geo-Mind: An advanced urban intent engine for decoding your environment using Gemini Intelligence." />
+    <meta name="theme-color" content="#0c0c0c" />
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Geo-Mind | Urban Intent Intelligence" />
+    <meta property="og:description" content="Decode your urban environment using high-fidelity spatial reasoning and Gemini AI." />
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧭</text></svg>" />
+    
+    <style>
+      /* Prevent pull-to-refresh on mobile if needed */
+      body {
+        overscroll-behavior-y: contain;
+      }
+    </style>
   </head>
-  <body>
+  <body class="bg-[#0c0c0c]">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
-

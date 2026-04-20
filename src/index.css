@@ -8,7 +8,7 @@
   --color-editorial-bg: #0c0c0c;
   --color-editorial-ink: #e5e5e1;
   --color-editorial-gold: #d4af37;
-  --color-editorial-border: rgba(229, 229, 225, 0.15);
+  --color-editorial-border: rgba(229, 229, 225, 0.1);
   --color-editorial-muted: #888888;
   
   --color-brand-primary: var(--color-editorial-gold);
@@ -19,6 +19,17 @@
   body {
     @apply bg-editorial-bg text-editorial-ink font-serif antialiased selection:bg-editorial-gold/30;
   }
+
+  /* Custom Scrollbar for a premium feel */
+  ::-webkit-scrollbar {
+    width: 4px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-editorial-ink/10 rounded-full hover:bg-editorial-gold/30 transition-colors;
+  }
 }
 
 @layer utilities {
@@ -27,14 +38,32 @@
   }
   
   .serif-display {
-    @apply font-serif text-6xl md:text-8xl leading-[0.9] italic tracking-[-0.03em];
+    @apply font-serif text-5xl md:text-8xl leading-[0.95] italic tracking-[-0.04em];
   }
   
   .editorial-card {
-    @apply bg-white/[0.03] border border-white/[0.08] p-6 transition-none;
+    @apply bg-white/[0.02] border border-white/[0.06] backdrop-blur-sm transition-all duration-500;
   }
   
   .editorial-border {
     @apply border-editorial-border;
+  }
+
+  /* Utility to hide standard scrollbars but keep functionality */
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .animate-spin-slow {
+    animation: spin 8s linear infinite;
+  }
+
+  @keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
   }
 }
