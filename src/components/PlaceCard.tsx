@@ -7,6 +7,7 @@ import React from 'react';
 import { motion } from 'motion/react';
 import { Clock, Navigation, MapPin, Star } from 'lucide-react';
 import { Place } from '../types';
+import { getMapsUrl, getDirectionsUrl, formatRating } from '../utils/formatters';
 
 interface PlaceCardProps {
   place: Place;
@@ -15,13 +16,11 @@ interface PlaceCardProps {
 
 export const PlaceCard: React.FC<PlaceCardProps> = ({ place, isHandsFree }) => {
   const handleMapsClick = () => {
-    const query = encodeURIComponent(`${place.name} ${place.address}`);
-    window.open(`https://www.google.com/maps/search/?api=1&query=${query}`, '_blank');
+    window.open(getMapsUrl(place.name, place.address), '_blank');
   };
 
   const handleNavigate = () => {
-    const query = encodeURIComponent(`${place.address}`);
-    window.open(`https://www.google.com/maps/dir/?api=1&destination=${query}`, '_blank');
+    window.open(getDirectionsUrl(place.address), '_blank');
   };
 
   return (
@@ -48,7 +47,7 @@ export const PlaceCard: React.FC<PlaceCardProps> = ({ place, isHandsFree }) => {
           {place.rating && (
             <div className="label-micro italic flex items-center gap-1">
               <Star className="w-3 h-3 fill-editorial-gold text-editorial-gold" />
-              Rating {place.rating}
+              Rating {formatRating(place.rating)}
             </div>
           )}
         </div>
