@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Libre Baskerville", Georgia, serif;
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  
+  --color-editorial-bg: #0c0c0c;
+  --color-editorial-ink: #e5e5e1;
+  --color-editorial-gold: #d4af37;
+  --color-editorial-border: rgba(229, 229, 225, 0.15);
+  --color-editorial-muted: #888888;
+  
+  --color-brand-primary: var(--color-editorial-gold);
+  --color-brand-secondary: #e5e5e1;
+}
+
+@layer base {
+  body {
+    @apply bg-editorial-bg text-editorial-ink font-serif antialiased selection:bg-editorial-gold/30;
+  }
+}
+
+@layer utilities {
+  .label-micro {
+    @apply font-sans text-[10px] uppercase tracking-[0.25em] text-editorial-muted font-semibold;
+  }
+  
+  .serif-display {
+    @apply font-serif text-6xl md:text-8xl leading-[0.9] italic tracking-[-0.03em];
+  }
+  
+  .editorial-card {
+    @apply bg-white/[0.03] border border-white/[0.08] p-6 transition-none;
+  }
+  
+  .editorial-border {
+    @apply border-editorial-border;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Geo-Mind",
+  "description": "An intent-driven urban discovery engine powered by Gemini and Google Maps grounding. Find places based on your mood, needs, and real-time context.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": []
+}
