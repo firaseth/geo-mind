@@ -54,4 +54,4 @@ A prestige design language that balances high-end editorial typography with tact
 Geo-Mind was built to bridge the gap between "Search" and "Intelligence." It is grounded in the belief that AI should be a proactive bridge between our digital needs and the physical world.
 
 ---
-*Developed by [Your Name] — 2026*
+*Developed by [firaseth] — 2026*
