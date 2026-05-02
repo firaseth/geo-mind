@@ -11,7 +11,10 @@ if (!API_KEY) {
   console.warn("VITE_GEMINI_API_KEY is not defined. AI features will be disabled.");
 }
 
-const genAI = new GoogleGenAI(API_KEY || "dummy_key");
+let genAI: GoogleGenAI | null = null;
+if (API_KEY) {
+  genAI = new GoogleGenAI(API_KEY);
+}
 
 export const aiService = {
   async generateIntentResponse(
